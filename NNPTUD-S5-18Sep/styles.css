@@ -1,0 +1,25 @@
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif}
+body{background:#f6f8fb;color:#111;margin:0;padding:20px}
+.container{max-width:920px;margin:0 auto;background:white;padding:20px;border-radius:10px;box-shadow:0 6px 24px rgba(30,41,59,0.08)}
+h1{margin-top:0;font-size:20px}
+.controls{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.search-block{flex:1;min-width:260px;position:relative}
+.search-block input[type=search]{width:100%;padding:10px 12px;border:1px solid #d6dbe6;border-radius:8px;font-size:14px}
+.suggestions{position:absolute;left:0;right:0;top:54px;z-index:30;background:white;border:1px solid #e1e6f0;border-radius:8px;max-height:220px;overflow:auto;list-style:none;margin:4px 0;padding:6px}
+.suggestions li{padding:8px 10px;border-radius:6px;cursor:pointer}
+.suggestions li:hover{background:#eef2ff}
+.hidden{display:none}
+
+.slider-block{width:320px;background:#fbfdff;padding:12px;border-radius:8px;border:1px solid #eef2f8}
+.ranges{display:flex;flex-direction:column;gap:10px}
+.range-item{display:flex;flex-direction:column}
+.range-item input[type=range]{width:100%}
+.buttons{display:flex;gap:8px;margin-top:8px}
+button{padding:8px 12px;border-radius:8px;border:0;background:#2563eb;color:white;cursor:pointer}
+button#resetFilters{background:#6b7280}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.card{background:white;border:1px solid #e6eef8;padding:12px;border-radius:8px;box-shadow:0 1px 0 rgba(16,24,40,0.02)}
+.card h3{margin:0 0 8px;font-size:16px}
+.card p{margin:0;color:#334155;font-size:14px}
+.status{margin-top:12px;color:#334155;font-size:14px}
+.small{font-size:12px;color:#64748b;margin-top:6px}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Posts Viewer - Search & Filter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Posts Viewer</h1>
+
+    <div class="controls">
+      <div class="search-block">
+        <label for="search">Tìm theo title</label>
+        <input id="search" type="search" placeholder="Gõ để tìm..." autocomplete="off" />
+        <ul id="suggestions" class="suggestions hidden" aria-hidden="true"></ul>
+      </div>
+
+      <div class="slider-block">
+        <label>Giới hạn views</label>
+        <div class="ranges">
+          <div class="range-item">
+            <label for="minRange">Min: <span id="minVal">0</span></label>
+            <input id="minRange" type="range" min="0" max="10000" value="0" />
+          </div>
+          <div class="range-item">
+            <label for="maxRange">Max: <span id="maxVal">6000</span></label>
+            <input id="maxRange" type="range" min="0" max="10000" value="6000" />
+          </div>
+        </div>
+        <div class="buttons">
+          <button id="applyFilters">Áp dụng</button>
+          <button id="resetFilters">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="postsContainer" class="posts"></div>
+    <div id="status" class="status">Kết quả sẽ hiển thị ở đây.</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
